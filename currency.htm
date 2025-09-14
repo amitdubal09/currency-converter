@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="design.css">
+</head>
+
+<body>
+    <div class="currency" id="header">
+        <p class="app-header" >currency Converter</p>
+
+
+        <div class="main" id="main">
+            <div class="icon">
+                <img class="currency-icon"
+                    src="/currency/vecteezy_currency-exchange-3d-illustration_13167051.png">
+            </div>
+
+
+            <span class="text">Enter Amount</span>
+            <input class="input" type="text" placeholder="100">
+
+            <div class="currency-selection">
+                <div class="from">
+                    <p class="p" id="amount-input">From</p>
+                    <div class="dropdowns">
+                        <select class="selection" id="from-selection" name="">
+                        </select>
+                    </div>
+                </div>
+
+
+                <img src="currency/sync_alt_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png">
+                <div class="to">
+                    <p class="p" id="amount-input">To</p>
+                    <div class="dropdowns">
+                        <select class="selection" id="to-selection" name="">
+                            <option></option>
+                        </select>
+                    </div>
+
+                </div>
+            </div>
+
+            <button class="exc-btn" id="btn" name="btn">Get Exchange Rate</button>
+            <p class="ans-space" id="result">100 USD = 8352.15 INR</p>
+
+        </div>
+    </div>
+    <script src="currency-codes.js"></script>
+    <script src="logic.js"></script>
+    <script src="api-key.js"></script>
+    </body>
+
+</html>
